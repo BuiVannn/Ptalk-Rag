@@ -1,0 +1,39 @@
+---
+id: que_huong
+ten_bai: Quê hương
+tac_gia: Tế Hanh
+the_loai: thơ
+nam_sang_tac: 1939
+hoan_canh: Được sáng tác khi tác giả đang học tại Huế (trường Quốc học), xa quê hương (làng An Phú, Bình Định) - một làng chài ven biển; nỗi nhớ quê da diết đã thôi thúc Tế Hanh viết bài thơ này khi ông mới 18 tuổi
+chu_de: Thể hiện tình yêu quê hương tha thiết, tự hào và nỗi nhớ da diết của người con xa quê; khắc họa vẻ đẹp bình dị, khỏe khoắn và đầy chất thơ của cuộc sống lao động làng chài ven biển miền Trung; ca ngợi những người dân chài khỏe mạnh, cần cù và tình cảm gắn bó với biển quê hương
+giai_doan: 1930 - 1945 (Trước Cách mạng tháng Tám - phong trào Thơ mới)
+lop: 9
+tap: 1
+so_bai: 1
+page_ref: 12
+---
+
+Làng tôi ở vốn làm nghề chài lưới:
+Nước bao vây, cách biển nửa ngày sông.
+Khi trời trong, gió nhẹ, sớm mai hồng,
+Dân trai tráng bơi thuyền đi đánh cá:
+
+Chiếc thuyền nhẹ băng như con tuấn mã
+Phăng mái chèo, mạnh mẽ vượt trường giang.
+Cánh buồm giương to như mảnh hồn làng
+Rướn thân trắng bao la thâu góp gió.
+
+Ngày hôm sau, ồn ào trên bến đỗ
+Khắp dân làng tấp nập đón ghe về.
+"Nhờ ơn trời biển lặng cá đầy ghe",
+Những con cá tươi ngon thân bạc trắng.
+
+Dân chài lưới, làn da ngăm rám nắng,
+Cả thân hình nồng thở vị xa xăm;
+Chiếc thuyền im bến mỏi trở về nằm
+Nghe chất muối thấm dần trong thớ vỏ.
+
+Nay xa cách lòng tôi luôn tưởng nhớ
+Màu nước xanh, cá bạc, chiếc buồm vôi,
+Thoáng con thuyền rẽ sóng chạy ra khơi,
+Tôi thấy nhớ cái mùi nồng mặn quá!

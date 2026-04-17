@@ -1,0 +1,349 @@
+[
+  {
+    "author_id": "te_hanh",
+    "ten_tac_gia": "Tế Hanh",
+    "ten_that": "Trần Tế Hanh",
+    "nam_sinh": 1921,
+    "nam_mat": 2009,
+    "que_quan": "Bình Sơn, Quảng Ngãi",
+    "giai_doan": "1930–1945",
+    "the_loai_chinh": [
+      "thơ"
+    ],
+    "phong_cach": "Thơ trong sáng, giản dị, giàu tình cảm, đặc biệt nồng nàn với quê hương miền biển",
+    "tieu_su": "Tế Hanh là nhà thơ lãng mạn thuộc phong trào Thơ Mới. Ông nổi tiếng với những bài thơ về quê hương xứ biển Quảng Ngãi, viết với tình cảm chân thành và da diết.",
+    "cac_bai_trong_sgk": [
+      "que_huong"
+    ]
+  },
+  {
+    "author_id": "bang_viet",
+    "ten_tac_gia": "Bằng Việt",
+    "ten_that": "Nguyễn Việt Bằng",
+    "nam_sinh": 1941,
+    "nam_mat": null,
+    "que_quan": "Thạch Thất, Hà Tây (nay là Hà Nội)",
+    "giai_doan": "1954–1975",
+    "the_loai_chinh": [
+      "thơ"
+    ],
+    "phong_cach": "Thơ giàu cảm xúc, thiên về hồi tưởng và suy tư, hình ảnh bình dị mà sâu sắc, thường khai thác ký ức tuổi thơ",
+    "tieu_su": "Bằng Việt là nhà thơ trưởng thành trong kháng chiến chống Mỹ. Ông học luật tại Liên Xô, trong thời gian đó sáng tác bài thơ Bếp lửa nổi tiếng. Ông từng là Chủ tịch Hội Liên hiệp Văn học Nghệ thuật Hà Nội.",
+    "cac_bai_trong_sgk": [
+      "bep_lua"
+    ]
+  },
+  {
+    "author_id": "nguyen_tuan",
+    "ten_tac_gia": "Nguyễn Tuân",
+    "ten_that": "Nguyễn Tuân",
+    "nam_sinh": 1910,
+    "nam_mat": 1987,
+    "que_quan": "Hà Nội",
+    "giai_doan": "Sau 1945",
+    "the_loai_chinh": [
+      "tùy bút",
+      "truyện ngắn"
+    ],
+    "phong_cach": "Văn phong tài hoa, uyên bác, độc đáo; khai thác cái đẹp ở mức hoàn hảo, ngôn ngữ giàu hình ảnh và nhạc điệu",
+    "tieu_su": "Nguyễn Tuân là một trong những nhà văn lớn của văn học Việt Nam hiện đại. Ông nổi tiếng với thể tùy bút và đặc biệt tôn thờ cái đẹp. Tác phẩm tiêu biểu: Vang bóng một thời, Sông Đà, Hà Nội ta đánh Mỹ giỏi.",
+    "cac_bai_trong_sgk": [
+      "ve_dep_cua_song_da"
+    ]
+  },
+  {
+    "author_id": "thanh_hai",
+    "ten_tac_gia": "Thanh Hải",
+    "ten_that": "Phạm Bá Ngoãn",
+    "nam_sinh": 1930,
+    "nam_mat": 1980,
+    "que_quan": "Phong Điền, Thừa Thiên Huế",
+    "giai_doan": "Sau 1975",
+    "the_loai_chinh": [
+      "thơ"
+    ],
+    "phong_cach": "Thơ chân thành, tha thiết, giàu tình yêu cuộc sống; hình ảnh thơ trong sáng, giản dị mang đậm chất Huế",
+    "tieu_su": "Thanh Hải là nhà thơ gắn bó với mảnh đất và con người Huế. Bài thơ Mùa xuân nho nhỏ được viết không lâu trước khi ông mất, thể hiện khát vọng cống hiến và tình yêu cuộc sống tha thiết.",
+    "cac_bai_trong_sgk": [
+      "mua_xuan_nho_nho"
+    ]
+  },
+  {
+    "author_id": "chu_van_son",
+    "ten_tac_gia": "Chu Văn Sơn",
+    "ten_that": "Chu Văn Sơn",
+    "nam_sinh": 1962,
+    "nam_mat": 2019,
+    "que_quan": "Nghệ An",
+    "giai_doan": "Sau 1975",
+    "the_loai_chinh": [
+      "nghị luận văn học",
+      "phê bình văn học"
+    ],
+    "phong_cach": "Văn phê bình tinh tế, sâu sắc, giàu cảm xúc; có khả năng phân tích và lý giải tác phẩm một cách thấu đáo",
+    "tieu_su": "Chu Văn Sơn là nhà phê bình văn học, giảng viên Đại học Sư phạm Hà Nội. Ông được biết đến qua nhiều công trình nghiên cứu và phê bình văn học có giá trị.",
+    "cac_bai_trong_sgk": [
+      "ve_hinh_tuong_ba_tu"
+    ]
+  },
+  {
+    "author_id": "hoai_thanh",
+    "ten_tac_gia": "Hoài Thanh",
+    "ten_that": "Nguyễn Đức Nguyên",
+    "nam_sinh": 1909,
+    "nam_mat": 1982,
+    "que_quan": "Nghi Lộc, Nghệ An",
+    "giai_doan": "1930–1945",
+    "the_loai_chinh": [
+      "nghị luận văn học",
+      "phê bình văn học"
+    ],
+    "phong_cach": "Văn phê bình mượt mà, tinh tế, uyên bác; đặc biệt nhạy cảm với cái hay, cái đẹp của tác phẩm văn chương",
+    "tieu_su": "Hoài Thanh là nhà phê bình văn học lớn nhất của văn học Việt Nam hiện đại. Tác phẩm Thi nhân Việt Nam (1942) viết cùng Hoài Chân là công trình nghiên cứu xuất sắc về phong trào Thơ Mới.",
+    "cac_bai_trong_sgk": [
+      "y_nghia_van_chuong"
+    ]
+  },
+  {
+    "author_id": "rasul_gamzatov",
+    "ten_tac_gia": "Ra-xun Gam-da-tốp",
+    "ten_that": "Rasul Gamzatov",
+    "nam_sinh": 1923,
+    "nam_mat": 2003,
+    "que_quan": "Cộng hòa Dagestan, Liên Xô (nay là Nga)",
+    "giai_doan": "Thế kỷ XX",
+    "the_loai_chinh": [
+      "thơ",
+      "nghị luận"
+    ],
+    "phong_cach": "Thơ văn mang tính triết lý sâu sắc, gắn liền với văn hóa và con người vùng Kavkaz; trữ tình và hùng tráng",
+    "tieu_su": "Ra-xun Gam-da-tốp là nhà thơ lớn của dân tộc Avar (Dagestan). Ông được trao Giải thưởng Lenin và nhiều giải thưởng văn học quốc tế. Cuốn Đa-ghex-xtan của tôi là tác phẩm nổi tiếng nhất của ông.",
+    "cac_bai_trong_sgk": [
+      "tho_ca"
+    ]
+  },
+  {
+    "author_id": "vu_duong_quy",
+    "ten_tac_gia": "Vũ Dương Quỹ",
+    "ten_that": "Vũ Dương Quỹ",
+    "nam_sinh": null,
+    "nam_mat": null,
+    "que_quan": "Việt Nam",
+    "giai_doan": "Sau 1975",
+    "the_loai_chinh": [
+      "nghị luận văn học"
+    ],
+    "phong_cach": "Phân tích văn học chặt chẽ, rõ ràng, có luận điểm sắc bén",
+    "tieu_su": "Vũ Dương Quỹ là nhà nghiên cứu văn học, tác giả của nhiều công trình phân tích tác phẩm văn học trong chương trình phổ thông.",
+    "cac_bai_trong_sgk": [
+      "tinh_da_nghia_banh_troi_nuoc"
+    ]
+  },
+  {
+    "author_id": "dao_thi_luyen_et_al",
+    "ten_tac_gia": "Đào Thị Luyến, Hoàng Trà My, Hoàng Lan Anh",
+    "ten_that": null,
+    "nam_sinh": null,
+    "nam_mat": null,
+    "que_quan": "Việt Nam",
+    "giai_doan": "Sau 1975",
+    "the_loai_chinh": [
+      "văn bản thông tin"
+    ],
+    "phong_cach": "Văn phong khoa học, chính xác, cung cấp thông tin về thiên nhiên và môi trường",
+    "tieu_su": "Nhóm tác giả chuyên viết về thiên nhiên và du lịch sinh thái Việt Nam.",
+    "cac_bai_trong_sgk": [
+      "vuon_quoc_gia_cuc_phuong"
+    ]
+  },
+  {
+    "author_id": "le_dinh_phuc",
+    "ten_tac_gia": "Lê Đình Phúc",
+    "ten_that": "Lê Đình Phúc",
+    "nam_sinh": null,
+    "nam_mat": null,
+    "que_quan": "Việt Nam",
+    "giai_doan": "Sau 1975",
+    "the_loai_chinh": [
+      "văn bản thông tin"
+    ],
+    "phong_cach": "Văn phong thông tin, giới thiệu di tích lịch sử rõ ràng, có chiều sâu văn hóa",
+    "tieu_su": "Tác giả viết về các di tích lịch sử và văn hóa Việt Nam.",
+    "cac_bai_trong_sgk": [
+      "ngo_mon"
+    ]
+  },
+  {
+    "author_id": "nguyen_thu_ha",
+    "ten_tac_gia": "Nguyễn Thu Hà",
+    "ten_that": "Nguyễn Thu Hà",
+    "nam_sinh": null,
+    "nam_mat": null,
+    "que_quan": "Việt Nam",
+    "giai_doan": "Sau 1975",
+    "the_loai_chinh": [
+      "văn bản thông tin"
+    ],
+    "phong_cach": "Văn phong báo chí, thông tin rõ ràng về khảo cổ học và di sản văn hóa",
+    "tieu_su": "Nhà báo, tác giả các bài viết về di sản văn hóa và khảo cổ học Việt Nam.",
+    "cac_bai_trong_sgk": [
+      "hoang_thanh_thang_long_unesco"
+    ]
+  },
+  {
+    "author_id": "ngo_nam",
+    "ten_tac_gia": "Ngô Nam",
+    "ten_that": "Ngô Nam",
+    "nam_sinh": null,
+    "nam_mat": null,
+    "que_quan": "Việt Nam",
+    "giai_doan": "Sau 1975",
+    "the_loai_chinh": [
+      "văn bản thông tin"
+    ],
+    "phong_cach": "Văn phong giới thiệu di tích lịch sử gắn liền với văn hóa Nam Bộ",
+    "tieu_su": "Tác giả viết về các di tích lịch sử văn hóa ở vùng Nam Bộ, đặc biệt là Sài Gòn – TP.HCM.",
+    "cac_bai_trong_sgk": [
+      "cot_co_thu_ngu"
+    ]
+  },
+  {
+    "author_id": "nguyen_du_truyen_ky",
+    "ten_tac_gia": "Nguyễn Dữ",
+    "ten_that": "Nguyễn Dữ",
+    "nam_sinh": null,
+    "nam_mat": null,
+    "que_quan": "Hải Dương",
+    "giai_doan": "Trung đại (thế kỷ XVI)",
+    "the_loai_chinh": [
+      "truyện truyền kì"
+    ],
+    "phong_cach": "Văn xuôi chữ Hán, kết hợp yếu tố hiện thực và kỳ ảo, phản ánh xã hội phong kiến qua số phận người phụ nữ",
+    "tieu_su": "Nguyễn Dữ là tác giả của Truyền kỳ mạn lục — tập truyện chữ Hán gồm 20 truyện, được coi là đỉnh cao của thể loại truyền kỳ Việt Nam. Ông sống ẩn dật, không ra làm quan dù có tài.",
+    "cac_bai_trong_sgk": [
+      "chuyen_nguoi_con_gai_nam_xuong"
+    ]
+  },
+  {
+    "author_id": "le_thanh_tong",
+    "ten_tac_gia": "Lê Thánh Tông",
+    "ten_that": "Lê Tư Thành",
+    "nam_sinh": 1442,
+    "nam_mat": 1497,
+    "que_quan": "Hà Nội",
+    "giai_doan": "Trung đại (thế kỷ XV)",
+    "the_loai_chinh": [
+      "thơ",
+      "truyện truyền kì"
+    ],
+    "phong_cach": "Văn chương bác học, uyên thâm; tác phẩm truyền kỳ giàu tính nhân văn và yếu tố kỳ ảo",
+    "tieu_su": "Lê Thánh Tông là vị vua thứ 5 của nhà Lê sơ, được coi là vị vua anh minh nhất lịch sử phong kiến Việt Nam. Ông cũng là nhà thơ, nhà văn lớn, sáng lập Hội Tao Đàn.",
+    "cac_bai_trong_sgk": [
+      "truyen_la_nha_thuyen_chai"
+    ]
+  },
+  {
+    "author_id": "nguyen_nhuoc_phap",
+    "ten_tac_gia": "Nguyễn Nhược Pháp",
+    "ten_that": "Nguyễn Nhược Pháp",
+    "nam_sinh": 1914,
+    "nam_mat": 1938,
+    "que_quan": "Hà Nội",
+    "giai_doan": "1930–1945",
+    "the_loai_chinh": [
+      "thơ"
+    ],
+    "phong_cach": "Thơ tươi trẻ, hóm hỉnh, mang màu sắc cổ tích và huyền thoại dân gian; giọng thơ nhẹ nhàng, duyên dáng",
+    "tieu_su": "Nguyễn Nhược Pháp là nhà thơ trẻ tài năng thuộc phong trào Thơ Mới, mất khi mới 24 tuổi. Ông để lại số lượng tác phẩm ít nhưng rất độc đáo, đặc biệt là các bài thơ khai thác đề tài lịch sử và huyền thoại.",
+    "cac_bai_trong_sgk": [
+      "son_tinh_thuy_tinh"
+    ]
+  },
+  {
+    "author_id": "bo_tung_linh",
+    "ten_tac_gia": "Bồ Tùng Linh",
+    "ten_that": "Bồ Tùng Linh (蒲松龄)",
+    "nam_sinh": 1640,
+    "nam_mat": 1715,
+    "que_quan": "Sơn Đông, Trung Quốc",
+    "giai_doan": "Trung đại (thế kỷ XVII–XVIII)",
+    "the_loai_chinh": [
+      "truyện truyền kì"
+    ],
+    "phong_cach": "Truyện ngắn chữ Hán kết hợp yếu tố kỳ ảo và hiện thực; phản ánh xã hội qua những câu chuyện về hồ ly, ma quỷ và thế giới siêu nhiên",
+    "tieu_su": "Bồ Tùng Linh là nhà văn Trung Quốc thời nhà Thanh, tác giả của Liêu Trai chí dị — tập truyện kỳ ảo nổi tiếng gồm gần 500 truyện ngắn. Ông thi hỏng nhiều lần và dành cả đời viết văn.",
+    "cac_bai_trong_sgk": [
+      "de_choi"
+    ]
+  },
+  {
+    "author_id": "nguyen_dinh_chieu",
+    "ten_tac_gia": "Nguyễn Đình Chiểu",
+    "ten_that": "Nguyễn Đình Chiểu",
+    "nam_sinh": 1822,
+    "nam_mat": 1888,
+    "que_quan": "Bến Tre",
+    "giai_doan": "Trung đại (thế kỷ XIX)",
+    "the_loai_chinh": [
+      "truyện thơ Nôm",
+      "thơ"
+    ],
+    "phong_cach": "Thơ văn mang tinh thần yêu nước và nhân nghĩa sâu sắc; ngôn ngữ bình dị mang đậm chất Nam Bộ; đề cao đạo đức, lòng trung nghĩa",
+    "tieu_su": "Nguyễn Đình Chiểu là nhà thơ lớn của miền Nam, bị mù từ năm 26 tuổi nhưng vẫn sáng tác và dạy học. Ông là biểu tượng của tinh thần kháng Pháp. Tác phẩm tiêu biểu: Lục Vân Tiên, Văn tế nghĩa sĩ Cần Giuộc.",
+    "cac_bai_trong_sgk": [
+      "luc_van_tien_cuu_kieu_nguyet_nga"
+    ]
+  },
+  {
+    "author_id": "nguyen_du",
+    "ten_tac_gia": "Nguyễn Du",
+    "ten_that": "Nguyễn Du",
+    "nam_sinh": 1765,
+    "nam_mat": 1820,
+    "que_quan": "Nghi Xuân, Hà Tĩnh",
+    "giai_doan": "Trung đại (thế kỷ XVIII–XIX)",
+    "the_loai_chinh": [
+      "truyện thơ Nôm",
+      "thơ chữ Hán"
+    ],
+    "phong_cach": "Thơ chữ Nôm điêu luyện bậc nhất; ngôn ngữ giàu nhạc điệu, hình ảnh; đặc biệt thấu hiểu và cảm thông với thân phận người phụ nữ",
+    "tieu_su": "Nguyễn Du là đại thi hào dân tộc Việt Nam, danh nhân văn hóa thế giới. Truyện Kiều (Đoạn trường tân thanh) là kiệt tác của văn học Việt Nam và nhân loại. Ông sống trong giai đoạn lịch sử đầy biến động cuối thế kỷ XVIII.",
+    "cac_bai_trong_sgk": [
+      "thuy_kieu_bao_an_bao_oan"
+    ]
+  },
+  {
+    "author_id": "bui_manh_nhi_nguyen_tan_phat",
+    "ten_tac_gia": "Bùi Mạnh Nhi, Nguyễn Tấn Phát",
+    "ten_that": null,
+    "nam_sinh": null,
+    "nam_mat": null,
+    "que_quan": "Việt Nam",
+    "giai_doan": "Sau 1975",
+    "the_loai_chinh": [
+      "nghị luận văn học"
+    ],
+    "phong_cach": "Nghiên cứu folklore học, phân tích cấu trúc truyện dân gian một cách hệ thống",
+    "tieu_su": "Hai nhà nghiên cứu văn học dân gian Việt Nam, chuyên về truyện cổ tích và văn học dân gian.",
+    "cac_bai_trong_sgk": [
+      "nhan_vat_li_tuong_truyen_co_tich"
+    ]
+  },
+  {
+    "author_id": "khuyet_danh",
+    "ten_tac_gia": "Khuyết danh",
+    "ten_that": null,
+    "nam_sinh": null,
+    "nam_mat": null,
+    "que_quan": "Việt Nam",
+    "giai_doan": "Trung đại",
+    "the_loai_chinh": [
+      "truyện thơ Nôm"
+    ],
+    "phong_cach": "Truyện thơ Nôm bình dân, gần gũi với đời sống nhân dân, mang tinh thần nhân đạo",
+    "tieu_su": "Tác giả khuyết danh — tác phẩm lưu truyền trong dân gian, không rõ người sáng tác.",
+    "cac_bai_trong_sgk": [
+      "tieng_dan_giai_oan"
+    ]
+  }
+]

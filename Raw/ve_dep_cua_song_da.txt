@@ -1,0 +1,25 @@
+---
+id: ve_dep_cua_song_da
+ten_bai: Vẻ đẹp của Sông Đà
+tac_gia: Nguyễn Tuân
+the_loai: tùy bút
+nam_sang_tac: 1960
+hoan_canh: Được sáng tác sau chuyến đi thực tế của nhà văn lên vùng Tây Bắc (1958-1960) trong phong trào xây dựng chủ nghĩa xã hội ở miền Bắc; bài tùy bút nằm trong tập "Sông Đà" - kết quả của chuyến đi gian khổ nhưng đầy cảm hứng của Nguyễn Tuân, nơi ông đã trực tiếp chứng kiến vẻ đẹp hùng vĩ và thơ mộng của thiên nhiên Tây Bắc, đặc biệt là con sông Đà
+chu_de: Ca ngợi vẻ đẹp thơ mộng, trữ tình của Sông Đà qua góc nhìn từ trên cao (máy bay) và dưới dòng sông (thuyền trôi); thể hiện tình yêu thiên nhiên tha thiết, niềm tự hào về cảnh sắc Tây Bắc; khắc họa Sông Đà như một "cố nhân" vừa quen thuộc, gần gũi vừa đầy bí ẩn, với những cung bậc cảm xúc phong phú (lúc dịu dàng, lúc hung bạo); ngợi ca vẻ đẹp hoang sơ, hùng vĩ nhưng cũng đầy chất thơ của núi rừng Tây Bắc
+giai_doan: Văn học hiện đại Việt Nam 1954-1975 (thời kỳ kháng chiến chống Mỹ, xây dựng chủ nghĩa xã hội ở miền Bắc)
+lop: 9
+tap: 1
+so_bai: 1
+page_ref: 18
+---
+
+Tôi có bay tạt ngang qua Sông Đà mấy lần, và thấy đó cũng là thêm cho mình một góc độ nhìn một cách nhìn về con sông Tây Bắc hung bạo và trữ tình.
+Từ trên tàu bay mà nhìn xuống Sông Đà, không ai trong tàu bay nghĩ rằng cái dây thừng ngoằn ngoèo dưới chân mình kia lại chính là cái con sông hằng năm và đời đời kiếp kiếp làm mình làm mẩy với con người Tây Bắc và phản ứng giận dỗi vô tội vạ với người lái đò Sông Đà. Cũng không ai nghĩ rằng đó là con sông của câu đồng dao thần thoại Sơn Tinh Thuỷ Tinh, *Núi cao sông hãy còn dài – Năm năm báo oán đời đời đánh ghen*. Hình như khi mà ta đã quen đọc bản đồ sông núi, thì mỗi lúc ngồi tàu bay trên chiều cao mà nhìn xuống đất nước Tổ quốc bao la, càng thấy quen thuộc với từng nét sông tải ra trên đại dương đá lờ lờ bóng mây dưới chân mình. Con Sông Đà tuôn dài tuôn dài như một áng tóc trữ tình, đầu tóc chân tóc ẩn hiện trong mây trời Tây Bắc bung nở hoa ban hoa gạo tháng Hai và
+cuồn cuộn mù khói núi Mèo đốt nương xuân. Tôi đã nhìn say sưa làn mây mùa xuân bay trên Sông Đà, tôi đã xuyên qua đám mây mùa thu mà nhìn xuống dòng nước Sông Đà. Mùa xuân dòng xanh ngọc bích, chứ nước Sông Đà không xanh màu xanh canh hến của sông Gâm, sông Lô. Mùa thu nước Sông Đà lừ lừ chín đỏ như da mặt một người bầm đi vì rượu bữa, lừ lừ cái màu đỏ giận dữ ở một người bất mãn bực bội gì mỗi độ thu về. Chưa hề bao giờ tôi thấy dòng Sông Đà là đen như thực dân Pháp đã đè ngửa con sông ta ra đổ mực Tây vào mà gọi bằng một cái tên Tây láo lếu, rồi cứ thế mà phiết vào bản đồ lai chữ.
+
+Con Sông Đà gợi cảm. Đối với mỗi người, Sông Đà lại gợi một cách. Đã có lần tôi nhìn Sông Đà như một cố nhân. Chuyến ấy ở rừng đi núi cũng đã hơi lâu, đã thấy thèm chỗ thoáng. Mải bám gót anh liên lạc, quên đi mất là mình sắp đổ ra Sông Đà. Xuống một cái dốc núi, trước mắt thấy loang loáng như trẻ con nghịch chiếu gương vào mắt mình rồi bỏ chạy. Tôi nhìn cái miếng sáng loé lên một màu nắng tháng Ba Đường thi *Yên hoa tam nguyệt há Dương Châu*. Bờ Sông Đà, bãi Sông Đà, chuồn chuồn bươm bướm trên Sông Đà. Chao ôi, trông con sông, vui như thấy nắng ròn tan sau kì mưa dầm, vui như nối lại chiêm bao đứt quãng. Đi rừng dài ngày rồi lại bắt ra Sông Đà, đúng thế, nó đằm đằm ấm ấm như gặp lại cố nhân, mặc dầu người cố nhân ấy mình biết là lắm bệnh lắm chứng, chốc dịu dàng đấy, rồi chốc lại bẳn tính và gắt gỏng thác lũ ngay đấy.
+Thuyền tôi trôi trên Sông Đà. 
+
+Cảnh ven sông ở đây lặng tờ. Hình như từ đời Trần đời Lê, quãng sông này cũng lặng tờ đến thế mà thôi. Thuyền tôi trôi qua một nương ngô nhú lên mấy lá ngô non đầu mùa. Mà tịnh không một bóng người. Cỏ gianh đồi núi đang ra những nõn búp. Một đàn hươu cúi đầu ngốn búp cỏ gianh đẫm sương đêm. Bờ sông hoang dại như một bờ tiền sử. Bờ sông hồn nhiên như một nỗi niềm cổ tích tuổi xưa. Chao ôi, thấy thèm được giật mình vì một tiếng còi xúp-lê của một chuyến xe lửa đầu tiên đường sắt Phú Thọ – Yên Bái – Lai Châu. Con hươu thơ ngộ ngẩng đầu nhung khỏi áng cỏ sương, chăm chăm nhìn tôi lừ lừ trôi trên một mũi đò. Hươu vểnh tai, nhìn tôi không chớp mắt mà
+như hỏi tôi bằng cái tiếng nói riêng của con vật lành: "Hỡi ông khách Sông Đà, có phải ông cũng vừa nghe thấy một tiếng còi sương?". Đàn cá dầm xanh quẫy vọt lên mặt sông bụng trắng như bạc rơi thoi. Tiếng cá đập nước sông đuổi mắt đàn hươu vụt biến. Thuyền tôi trôi trên *Dải Sông Đà bọt nước lênh bênh – Bao nhiêu cảnh bấy nhiêu tình* của *một người tình nhân chưa quen biết* (Tản Đà). Dòng sông quãng này lững lờ như nhớ thương những hòn đá thác xa xôi để lại trên thượng nguồn Tây Bắc. Và con sông như đang lắng nghe những giọng nói êm êm của người xuôi, và con sông đang trôi những con đò mình nở chạy buồm vải nó khác hẳn những con đò đuôi én thắt mình dây cổ điển trên dòng trên.
+

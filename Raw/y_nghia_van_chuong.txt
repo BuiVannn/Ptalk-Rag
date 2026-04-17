@@ -1,0 +1,30 @@
+---
+id: y_nghia_van_chuong
+ten_bai: Ý nghĩa văn chương
+tac_gia: Hoài Thanh
+the_loai: nghị luận
+nam_sang_tac: 1936
+hoan_canh: Được viết trong bối cảnh phong trào Thơ mới đang phát triển mạnh mẽ và cuộc tranh luận về "nghệ thuật vị nghệ thuật" hay "nghệ thuật vị nhân sinh" diễn ra sôi nổi trên văn đàn Việt Nam; bài viết thể hiện quan điểm của Hoài Thanh với tư cách là một nhà phê bình văn học xuất sắc, đồng thời là tiếng nói khẳng định vai trò và sứ mệnh cao cả của văn chương đối với đời sống con người
+chu_de: "Bàn luận về nguồn gốc, bản chất và công dụng của văn chương; khẳng định nguồn gốc cốt yếu của văn chương là lòng thương người, tình cảm nhân đạo và lòng vị tha; văn chương có hai chức năng chính: hình dung sự sống và sáng tạo ra sự sống; công dụng của văn chương là giúp con người có thêm tình cảm mới, luyện những tình cảm sẵn có, mở rộng và làm phong phú đời sống tâm hồn; đề cao vai trò của nhà văn - những người có thiên tài sáng tạo ra cái đẹp, làm thay đổi cách cảm nhận thế giới của nhân loại"
+
+giai_doan: Văn học hiện đại Việt Nam 1930 - 1945 (Phong trào Thơ mới)
+lop: 9
+tap: 1
+so_bai: 2
+page_ref: 37
+---
+
+**1.** Người ta kể chuyện đời xưa một nhà thi sĩ Ấn Độ trông thấy một con chim bị thương rơi xuống bên chân mình. Thi sĩ thương hại quá, khóc nức lên, quả tim cùng hoà một nhịp với sự run rẩy của con chim sắp chết. Tiếng khóc ấy, dịp đau thương ấy chính là nguồn gốc của thi ca.
+Câu chuyện có lẽ chỉ là một câu chuyện hoang đường, song không phải không có ý nghĩa. Nguồn gốc cốt yếu của văn chương là lòng thương người và rộng ra thương cả muôn vật, muôn loài. Nói một cách khác, nhà văn phải biết quên mình trong ngoại cảnh.
+Cảnh trời với lòng người như một đám rừng sâu thẳm, hoa có hương thơm, sắc lạ vô cùng mà người đời là những khách vào rừng lại vì còn phải mưu cầu sự sống, nên chỉ lo bề mảng đào củ, bao nhiêu cảnh đẹp, bao nhiêu hiện tượng li kì đều bỏ qua không biết, không thưởng thức.[…] Vén tấm màn đen ấy, tìm những cái hay, cái đẹp, cái lạ trong cảnh trí thiên nhiên và trong tâm linh người ta rồi mượn câu văn, tiếng hát, tấm đá, bức tranh làm cho người ta cùng nghe, cùng thấy, cùng cảm, đó là nhiệm vụ của nghệ thuật và, nói riêng ra, cũng là nhiệm vụ của văn chương.
+
+Làm trọn nhiệm vụ ấy, nhà văn sẽ quên mình, thoát mình ra ngoài phạm vi hẹp hòi của bản thân để sống cái đời của mọi người, mọi vật. Văn chương sẽ là hình dung của sự sống muôn hình vạn trạng. Chẳng những thế, văn chương còn sáng tạo ra sự sống. Vũ trụ này tầm thường, chật hẹp, không đủ thoả mãn mối tình cảm dồi dào của nhà văn? Nhà văn sẽ sáng tạo ra những thế giới khác, những người, những vật khác. Sự sáng tạo này cũng có thể xem là xuất ở mối tình yêu thương tha thiết. Yêu thương ngay những điều chưa có trong thực tế để gọi nó vào thực tế. […] Những thế giới tưởng tượng trong văn chương cũng sáng tạo ra bởi lòng yêu thương vô cùng của nhà văn. Nếu có một người yêu Thuý Kiều còn nồng nàn hơn Kim Trọng, người ấy là Nguyễn Du và chính Nguyễn Du đã trao sự sống của mình cho thiếu nữ trong truyện.
+Vậy thì, hoặc hình dung sự sống, hoặc sáng tạo ra sự sống, nguồn gốc của văn chương là tình cảm, là lòng vị tha. Và vì thế, công dụng của văn chương cũng là giúp cho tình cảm và gợi lòng vị tha.
+
+**2.** Văn chương gây cho ta những tình cảm ta không có, luyện những tình cảm ta sẵn có; cuộc đời phù phiếm và chật hẹp của cá nhân vì văn chương mà trở nên thâm trầm và rộng rãi đến nghìn lần.
+Có kẻ nói từ khi thi sĩ ca tụng cảnh núi non, hoa cỏ, núi non, hoa cỏ mới đẹp; từ khi có người lấy tiếng chim kêu, tiếng suối chảy làm đề ngâm vịnh, tiếng chim, tiếng suối nghe mới hay. Lời ấy không có gì là quá đáng.
+
+Ta có thể tìm rất dễ dàng những ví dụ để chứng rằng, phần nhiều những tình cảm, những cảm giác của người thời bây giờ đều do một ít người xưa có thiên tài sáng tạo ra và lưu truyền lại. Trên quả đất này từ khi có loài người bao giờ vẫn núi non ấy, cây cỏ ấy, thế mà một người đời xưa với một người đời nay nào có trông thấy như nhau. Cả phong cảnh đã thay hình đổi dạng từ khi có những nhà văn đưa cảm giác riêng của họ làm thành cảm giác chung của mọi người. Và có thể nói rằng thế giới như ngày nay là một sự sáng tạo của họ.
+
+Nếu trong pho lịch sử loài người xoá các thi nhân, văn nhân và đồng thời trong tâm linh loài người xoá hết những dấu vết họ còn lưu lại thì cái cảnh tượng nghèo nàn sẽ đến bực nào!
+Vậy thì văn chương cứ làm tròn nhiệm vụ tự nhiên của nó cũng đã có ích rồi. Nhà nghệ thuật vị nghệ thuật theo lời Tê-ô-phin Gâu-chê (Théophile Gautier) nói: "Chỉ có cái gì vô ích mới đẹp". Trái lại, chúng tôi tin rằng cái đẹp tự nhiên đã có ích rồi. Vì cái đẹp văn chương theo chúng tôi là những tình cảm, những cảm giác mới lạ có sức trau dồi, tô điểm cho đời người và trao cho cuộc đời một ý nghĩa sâu, rộng.

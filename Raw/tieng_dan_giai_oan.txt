@@ -1,0 +1,53 @@
+---
+id: tieng_dan_giai_oan
+ten_bai: Tiếng đàn giải oan
+tac_gia: Khuyết danh
+the_loai: truyện thơ Nôm
+nam_sang_tac: Thế kỷ XIX (không rõ năm chính xác)
+hoan_canh: Được sáng tác trong bối cảnh văn học dân gian và truyện thơ Nôm phát triển mạnh ở Việt Nam thế kỷ XIX; tác phẩm thuộc thể loại truyện thơ Nôm bình dân, lưu truyền trong dân gian, không rõ tác giả; nội dung dựa trên cốt truyện cổ tích "Thạch Sanh" hoặc các mô-típ dân gian về ân oán, đền ơn trả oán, tiếng đàn thần kỳ có sức mạnh cảm hóa và giải oan
+chu_de: Thể hiện niềm tin vào công lý, vào sự báo ứng "ở hiền gặp lành, ác giả ác báo"; đề cao sức mạnh của nghệ thuật (tiếng đàn) trong việc giải oan, bày tỏ sự thật; ca ngợi tấm lòng thủy chung, son sắt của người phụ nữ đối với người cứu mình; đồng thời lên án sự bạc ác, phụ bạc, tham lam của những kẻ như Lý Thông; khẳng định chân lý "thiện thắng ác" trong đời sống
+giai_doan: Văn học trung đại Việt Nam (thế kỷ XIX)
+lop: 9
+tap: 1
+so_bai: 5
+page_ref: 139
+---
+
+Trong lòng cũng chẳng giận thù cùng ai.  
+Nhân khi vắng về thành thơi  
+Chàng bèn mới hỏi rằng ai lạ lùng?  
+Quân rằng: “Quốc tế quận công”,  
+Chính danh tên gọi Lý Thông thực người”.  
+
+Biết ăn quả lại quên ơn người trồng!  
+Đàn kêu: năn nỉ trong lòng,  
+Tiếng to tiếng trúc đều cùng như dư.  
+Đàn kêu: Trách Hán, quên Hồ  
+Trách Tần quên Sở, trách Ngô quên Tề.  
+Đàn kêu thấu đến cung phi,  
+Trách nàng công chúa vậy thì sai ngoa!  
+Nàng đương rầu rĩ mặt hoa,  
+Tiếng đàn lừng lẫy như là oán ân.  
+Khác nào như có phùng xuân,  
+Cười cười, nói nói trước sân trình bày.  
+Rằng: “Đàn ai gảy đâu đây?  
+Xin cha đòi lại ngày rày cho tôi”.  
+Viện vương nghe nói phút cười,  
+Trong lòng hớn hở mừng vui nào tày.  
+
+Rằng: “Từ phải nạn đến nay,  
+Làm sao con cứ chẳng hay nói mà?  
+Làm cho chua xót lòng cha,  
+Cầu trời khấn Phật, kể đà hết hơi.  
+Hay là nghe tiếng đàn người,  
+Thì con phải nói khúc nhôi cha tưởng”.  
+Nàng nghe bày tỏ mọi đường,  
+Rằng: “Người đàn ấy thực chàng cứu tôi.  
+Dưới hang đã ngó một nhời,  
+Rằng về loan phượng kết đòi duyên vàng.  
+Lý Thông bạc ác phũ phàng,  
+Cửa hang lắp lại tìm đường tranh công.  
+Vì con lâu chẳng thấy chồng,  
+Trong lòng luống những giận lòng cảm đi”.  
+Nghe lời con nói một khi,  
+Lệnh truyền nội giám tức thì đòi ngay.  

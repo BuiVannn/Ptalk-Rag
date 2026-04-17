@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.vscode/
+bak/
+sgk.db
+test_out.txt
+test_out_logic.txt
+qdrant_data/
+embeddings/

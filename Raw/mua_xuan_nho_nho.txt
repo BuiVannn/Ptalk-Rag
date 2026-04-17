@@ -1,0 +1,51 @@
+---
+id: mua_xuan_nho_nho
+ten_bai: Mùa xuân nho nhỏ
+tac_gia: Thanh Hải
+the_loai: thơ
+nam_sang_tac: 1980
+hoan_canh: Được sáng tác trong những ngày cuối đời của tác giả khi ông đang nằm trên giường bệnh tại thành phố Huế, trước khi qua đời khoảng một tháng; bài thơ là tâm niệm, khát vọng được cống hiến một mùa xuân nho nhỏ của riêng mình cho đất nước, cho cuộc đời
+chu_de: Thể hiện tình yêu thiên nhiên, yêu cuộc sống, khát vọng hòa nhập và cống hiến những gì đẹp đẽ nhất cho đất nước; ngợi ca mùa xuân của đất trời, mùa xuân của đất nước với những con người lao động và chiến đấu; ước nguyện chân thành, khiêm tốn được góp một "mùa xuân nho nhỏ" vào mùa xuân lớn của dân tộc
+giai_doan: 1975 - 1985 (Sau giải phóng, thống nhất đất nước)
+lop: 9
+tap: 1
+so_bai: 1
+page_ref: 22
+---
+
+Mọc giữa dòng sông xanh
+Một bông hoa tím biếc
+Ơi con chim chiền chiện
+Hót chi mà vang trời
+Từng giọt long lanh rơi
+Tôi đưa tay tôi hứng.
+
+Mùa xuân người cầm súng
+Lộc giắt đầy trên lưng
+Mùa xuân người ra đồng
+Lộc trải dài nương mạ
+Tất cả như hối hả
+Tất cả như xôn xao...
+
+Đất nước bốn ngàn năm
+Vất vả và gian lao
+Đất nước như vì sao
+Cứ đi lên phía trước.
+
+Ta làm con chim hót
+Ta làm một cành hoa
+Ta nhập vào hoà ca
+Một nốt trầm xao xuyến.
+
+Một mùa xuân nho nhỏ
+Lặng lẽ dâng cho đời
+Dù là tuổi hai mươi
+Dù là khi tóc bạc.
+
+Mùa xuân – ta xin hát
+Câu Nam ai, Nam bình
+Nước non ngàn dặm mình
+Nước non ngàn dặm tình
+Nhịp phách tiền đất Huế.
+
+11/1980

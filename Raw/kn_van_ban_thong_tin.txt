@@ -1,0 +1,71 @@
+---
+id: tri_thuc_ngu_van_9_bai3
+ten: "Tri thức Ngữ văn: Văn bản giới thiệu danh lam thắng cảnh hoặc di tích lịch sử; Cách trình bày thông tin theo các đối tượng phân loại; Bài phỏng vấn; Phương tiện phi ngôn ngữ; Nghĩa và cách dùng tên viết tắt một số tổ chức quốc tế"
+loai: tri_thuc_ngu_van
+bai: 3
+chu_de: [văn bản thông tin, danh lam thắng cảnh, di tích lịch sử, trình bày thông tin theo đối tượng phân loại, bài phỏng vấn, phương tiện phi ngôn ngữ, tên viết tắt tổ chức quốc tế]
+lop: 9
+tap: 1
+---
+
+# TRI THỨC NGỮ VĂN
+
+## Văn bản giới thiệu một danh lam thắng cảnh hoặc di tích lịch sử
+
+Văn bản giới thiệu một danh lam thắng cảnh hoặc di tích lịch sử thuộc loại văn bản thông tin, cung cấp cho người đọc thông tin về một danh lam thắng cảnh hoặc di tích lịch sử.
+
+### Về cấu trúc, kiểu văn bản này thường có ba phần:
+
+- Phần mở đầu: giới thiệu khái quát về danh lam thắng cảnh hoặc di tích lịch sử.
+
+- Phần nội dung: giới thiệu có hệ thống những phương diện khác nhau của danh lam thắng cảnh hoặc di tích lịch sử. Nội dung có thể trình bày thông tin về vị trí địa lí, lịch sử hình thành, nhân vật lịch sử có liên quan, đặc điểm kiến trúc/ cảnh quan, vẻ đẹp/ sức hấp dẫn, cách thức tham quan,…
+
+- Phần kết thúc: nhận xét khái quát về giá trị của danh lam thắng cảnh hoặc di tích lịch sử trong đời sống văn hoá, tinh thần của con người; có thể bày tỏ tình cảm, thái độ của người viết dành cho danh lam thắng cảnh hoặc di tích lịch sử.
+
+### Về đặc điểm hình thức: Có thể sử dụng các đề mục để làm nổi bật thông tin chính; một số từ ngữ chuyên ngành (kiến trúc, lịch sử, địa lí, sinh vật,…); từ ngữ giàu giá trị miêu tả, biểu cảm; hình ảnh minh họa, sơ đồ/ bản đồ chỉ dẫn,…
+
+### Về cách trình bày thông tin: Thông tin thường được trình bày theo trật tự thời gian, theo trật tự không gian, theo cách phân loại đối tượng (ví dụ: phân loại các đặc điểm kiến trúc, tự nhiên, xã hội,… của danh lam thắng cảnh/ di tích lịch sử),…
+
+Để giúp người đọc dễ dàng hình dung về đặc điểm kiến trúc, cảnh quan, vẻ đẹp của danh lam thắng cảnh/ di tích lịch sử và tác động đến cảm xúc của người đọc, người viết có thể sử dụng kết hợp các yếu tố miêu tả, tự sự, biểu cảm.
+
+---
+
+## Cách trình bày thông tin theo các đối tượng phân loại
+
+Trong văn bản thông tin, ngoài cách trình bày thông tin theo trật tự thời gian, quan hệ nhân quả, mức độ quan trọng của đối tượng (đã học ở lớp 7), cấu trúc so sánh và đối chiếu (đã học ở lớp 8), thông tin trong văn bản còn có thể được trình bày theo các đối tượng phân loại.
+
+Văn bản trình bày thông tin theo các đối tượng phân loại thường tổ chức thông tin theo cấu trúc: (1) giới thiệu tổng quan, khái quát về các đối tượng được phân loại; (2) giới thiệu chi tiết từng đối tượng cụ thể.
+
+## Bài phỏng vấn
+
+Bài phỏng vấn thuộc văn bản thông tin, trình bày nội dung cuộc trao đổi về một chủ đề nhất định, trong đó người phỏng vấn đặt câu hỏi và người được phỏng vấn trả lời. Có nhiều cách phân loại bài phỏng vấn. Chẳng hạn: về phương pháp phỏng vấn, có bài phỏng vấn cá nhân, bài phỏng vấn nhóm; về cách thức phỏng vấn, có phỏng vấn trực tiếp, phỏng vấn gián tiếp (qua điện thoại).
+
+Về bố cục, bài phỏng vấn thường có ba phần:
+
+Phần mở đầu: giới thiệu khái quát mục đích và/ hoặc nội dung chính của buổi phỏng vấn.
+
+Phần nội dung: lần lượt trình bày hệ thống câu hỏi và câu trả lời liên quan đến vấn đề/ đối tượng cần phỏng vấn.
+
+Phần kết thúc: lời cảm ơn và/ hoặc lời chúc của người phỏng vấn.
+
+Về hình thức, bài phỏng vấn có những đặc điểm sau: phân biệt hệ thống câu hỏi và câu trả lời bằng cách dùng kí hiệu, màu sắc, kiểu chữ,...; sử dụng hệ thống câu hỏi mở và thuật ngữ chuyên ngành, số liệu, dữ kiện,... để thu thập thông tin về vấn đề/ đối tượng cần phỏng vấn; có thể kết hợp các phương tiện phi ngôn ngữ (sơ đồ, hình ảnh, bảng biểu,...) để làm nổi bật những thông tin quan trọng trong câu trả lời.
+
+## Phương tiện phi ngôn ngữ
+
+Trong văn bản thông tin, người viết thường sử dụng phương tiện phi ngôn ngữ (hình ảnh, đồ thị, sơ đồ, bảng biểu, bản đồ,...) để trình bày thông tin một cách trực quan và làm nổi bật những thông tin quan trọng. Ngoài ra, trong một số trường hợp, phương tiện phi ngôn ngữ có thể cung cấp thêm thông tin về đối tượng chưa được thể hiện bằng phương tiện ngôn ngữ.
+
+Ví dụ, sơ đồ khu di tích thành Cổ Loa trong hình sau đã cung cấp thông tin chi tiết về kiến trúc của thành Cổ Loa một cách trực quan, ngắn gọn; làm nổi bật thông tin quan trọng “thành Cổ Loa là một phòng tuyến bảo vệ kiên cố, không thể đánh từ ngoài vào”; cung cấp thêm thông tin chưa được trình bày bằng phương tiện ngôn ngữ (vị trí của những đình, chùa, đền, xóm làng và cầu trong thành Cổ Loa).
+
+# Em có biết?
+
+Thành Cổ Loa đắp bằng đất, gồm ba vòng khép kín, chu vi khoảng 16 000 m, cao từ 5 m đến 10 m. Mặt ngoài dốc thẳng đứng, mặt trong dốc thoải thời để đánh vào thì khó, đánh ra thì dễ. Cả ba vòng thành đều có hào nước bao quanh, nối liền với nhau và nối thông với sông Hồng nên lúc nào cũng đảm bảo nước ngập. Thành nội có hình chữ nhật, nay vẫn còn di tích nơi vua thiết triều. Với hệ thống hào – sông, thành và luỹ kết hợp chặt chẽ, thành Cổ Loa là một phòng tuyến bảo vệ kiên cố không thể đánh từ ngoài vào.
+
+## Nghĩa và cách dùng tên viết tắt một số tổ chức quốc tế quan trọng
+
+Tên viết tắt của các tổ chức quốc tế: UN, UNICEF, WHO, WB, IMF, ASEAN, WTO
+
+Tên đầy đủ của các tổ chức quốc tế: United Nations, United Nations International Children's Emergency Fund, World Health Organization, World Bank, International Monetary Fund, Association of South East Asian Nations, World Trade Organization
+
+Nghĩa của tên viết tắt: Liên hợp quốc (Liên hiệp quốc), Quỹ Nhi đồng Liên hợp quốc, Tổ chức Y tế Thế giới, Ngân hàng Thế giới, Quỹ Tiền tệ Quốc tế, Hiệp hội các Quốc gia Đông Nam Á, Tổ chức Thương mại Thế giới
+
+Trong khi tạo lập văn bản, chúng ta có thể sử dụng tên viết tắt của các tổ chức quốc tế để làm cho văn bản ngắn gọn hơn.

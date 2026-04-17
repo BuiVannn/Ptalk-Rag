@@ -1,0 +1,44 @@
+---
+id: tri_thuc_ngu_van_9_bai4
+ten: "Tri thức Ngữ văn: Truyện truyền kì; Lời đối thoại và độc thoại trong văn bản truyện; Cách dẫn trực tiếp, dẫn gián tiếp và việc sử dụng dấu câu"
+loai: tri_thuc_ngu_van
+bai: 4
+chu_de: [truyện truyền kì, không gian truyền kì, thời gian truyền kì, nhân vật truyền kì, cốt truyện truyền kì, lời đối thoại, lời độc thoại, dẫn trực tiếp, dẫn gián tiếp]
+lop: 9
+tap: 1
+---
+# TRI THỨC NGỮ VĂN
+
+## Truyện truyền kì
+
+_Truyện truyền kì_ là một thể loại văn xuôi tự sự thời trung đại, phản ánh hiện thực qua những yếu tố kì lạ, hoang đường. Ở Việt Nam, truyện truyền kì được viết bằng chữ Hán, phát triển mạnh ở thế kỉ XVI – XVII, tiêu biểu là Thánh Tông di thảo, tương truyền của Lê Thánh Tông, _Truyền kì mạn lục_ của Nguyễn Dữ.
+
+Đặc điểm của truyện truyền kì thể hiện qua các yếu tố: không gian, thời gian, nhân vật, cốt truyện, lời của người kể chuyện và lời của nhân vật.
+
+_Không gian truyền kì:_ Trong truyện truyền kì, thế giới con người và thế giới thánh thần, ma, quỷ có sự tương giao. Điều này làm nên đặc điểm riêng cho không gian truyện truyền kì – không gian giàu yếu tố kì ảo.
+
+_Thời gian truyền kì:_ Có sự khác biệt về thời gian ở cõi trần với cõi âm ti, thuỷ phủ hoặc nơi thượng giới (biểu hiện qua nhịp độ nhanh chậm của thời gian); con người có thể sống nhiều đời, nhiều cuộc đời hoặc sống nhờ các phép thuật kì ảo.
+
+_Nhân vật trong truyện truyền kì:_ Nhân vật có thể là con người hay thần linh, ma, quỷ,… Nếu nhân vật là con người, họ thường có nét đặc biệt nào đó; nếu nhân vật là thần linh, ma, quỷ, họ thường mang hình ảnh, tính cách của con người.
+
+_Cốt truyện trong truyện truyền kì:_ Truyện truyền kì thường sử dụng yếu tố kì ảo tạo nên những biến đổi bất ngờ và hợp lí hoá những điều ngẫu nhiên, bất bình thường trong cốt truyện.
+
+_Lời của người kể chuyện:_ Lời của người kể chuyện trong truyện truyền kì là lời kể của một người biết hết mọi chuyện ở trần gian, địa phủ, thượng giới; mọi hành động, suy nghĩ của nhân vật. Lời của người kể chuyện thường chiếm tỉ lệ cao trong văn bản.
+
+
+## Lời đối thoại và độc thoại trong văn bản truyện
+
+_Lời đối thoại trong văn bản truyện_ là lời thoại giữa các nhân vật, thể hiện nội dung giao tiếp của họ trong sự luân phiên (người nói và người nghe) đổi vai cho nhau. _Lời độc thoại trong văn bản truyện_ là lời nhân vật tự nói với mình, thường dưới dạng lời nói thầm trong đầu (độc thoại nội tâm).
+
+## Cách dẫn trực tiếp, cách dẫn gián tiếp và việc sử dụng dấu câu
+
+Trong giao tiếp, tuỳ vào tình huống cụ thể, ta có thể dẫn lại lời nói hay ý nghĩ của một người nào đó theo cách dẫn trực tiếp hoặc dẫn gián tiếp.
+
+*Dẫn trực tiếp* là nhắc lại nguyên văn lời nói hay ý nghĩ của một người/ một nhân vật. Phần dẫn trực tiếp thường được đặt trong dấu ngoặc kép.
+
+Ví dụ: *Thành xem trăn trở, tự nhủ: “Phải chăng bức vẽ này chỉ cho ta chỗ bắt dế?”*.  
+*(Bồ Tùng Linh, Dế chọi)*
+
+*Dẫn gián tiếp* là thuật lại lời nói hay ý nghĩ của một người/ một nhân vật theo cách diễn đạt của mình. Phần dẫn gián tiếp thường dùng kèm các từ “rằng”, “là”,… và không được đặt trong ngoặc kép.
+
+Ví dụ: Phần “chuyện kia do ai nói ra” trong câu “Nhưng nàng hỏi chuyện kia do ai nói ra, thì lại giấu không kể lời con nói;…” (Nguyễn Dữ, Chuyện người con gái Nam Xương) là lời nói của Vũ Nương được dẫn gián tiếp.

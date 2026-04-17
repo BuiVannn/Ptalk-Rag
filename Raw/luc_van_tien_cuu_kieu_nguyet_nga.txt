@@ -1,0 +1,81 @@
+---
+id: luc_van_tien_cuu_kieu_nguyet_nga
+ten_bai: Lục Vân Tiên cứu Kiều Nguyệt Nga
+tac_gia: Nguyễn Đình Chiểu
+the_loai: truyện thơ Nôm
+nam_sang_tac: Đầu những năm 1850 (thập niên 50 của thế kỷ XIX)
+hoan_canh: Được sáng tác trong thời kỳ tác giả sống và dạy học tại Ba Tri (Bến Tre), sau khi bị mù cả hai mắt; truyện được viết để truyền bá đạo lý làm người, đề cao tinh thần nhân nghĩa, trọng tài đức, căm ghét cái ác, đồng thời phản ánh xã hội đương thời với nhiều bất công
+chu_de: Ca ngợi tinh thần nhân nghĩa, trọng nghĩa khinh tài; khắc họa vẻ đẹp của nhân vật Lục Vân Tiên (dũng cảm, hào hiệp, trượng nghĩa) và Kiều Nguyệt Nga (thủy chung, tình nghĩa, hiếu thảo); đề cao mối quan hệ ân tình, trọng đạo lý làm người "thương người như thể thương thân"
+giai_doan: Văn học trung đại Việt Nam nửa cuối thế kỷ XIX (1850-1900)
+lop: 9
+tap: 1
+so_bai: 5
+page_ref: 126
+---
+
+Lục Vân Tiên là chàng trai khôi ngô tuấn tú, văn võ song toàn. Trên đường về nhà thăm cha mẹ trước khi đi thi, Vân Tiên gặp bọn cướp Phong Lai đang hoành hành. Chàng đã một mình đánh tan bọn cướp, cứu Kiều Nguyệt Nga. Cảm ấn đức ấy, Nguyệt Nga tự nguyện gắn bó suốt đời với Vân Tiên, tự tay về một bức hình chàng và luôn giữ bên mình. Trên đường tiếp tục cuộc hành trình, Vân Tiên gặp, kết bạn với hai sĩ tử là Hớn Minh và Vương Tử Trực. Đến kinh đô, Vân Tiên gặp Trịnh Hâm, Bùi Kiệm. Lúc sắp vào trường thi, Vân Tiên được tin mẹ mất nên chàng đã bỏ thi trở về quê chịu tang.
+Dọc đường về, Vân Tiên đau mắt nặng rồi bị mủ cả hai mắt, lại bị Trịnh Hâm và cha con Võ Công hăm hại. Cuối cùng, chàng được cứu sống, được tiền cho thuốc nên mất sáng lại. Về phần Nguyệt Nga, nghe tin Lục Vân Tiên chết, nàng thể trọn đời không lấy ai khác. Thái sư đường triều hồi cưới nàng cho con trai không được nên thù oán, tâu vua bắt Nguyệt Nga đi công giặc Ô Qua. Thuyền đi tới biên giới, nàng mang theo bức hình Vân Tiên nhảy xuống sông tự tử. Phật Bà Quan Âm đưa nàng dạt vào vườn hoa nhà họ Bùi. Bùi Công nhận nàng làm con nuôi, nhưng Bùi Kiệm lại đòi lấy nàng làm vợ. Nguyệt Nga phải trốn khỏi nhà họ Bùi, vào rừng nương tựa một bà lão dệt vải. Lục Vân Tiên thì đỗ Trạng nguyên và được nhà vua cử đi dẹp giặc Ô Qua. Đánh tan giặc, Vân Tiên lạc trong rừng, đến nhà bà lão hồi thăm đường và gặp lại Nguyệt Nga. Chàng về triều tâu lại sự tỉnh, nhờ đó, kẻ gian ác đã bị trừng trị, người nhân nghĩa đã được đến đáp, Lục Vân Tiên và Kiều Nguyệt Nga được sum vẫy, hạnh phúc.
+Truyện Lục Vân Tiên là truyện thơ Nôm được Nguyễn Đình Chiểu sáng tác theo thể lục bát vào đầu những năm 50 của thế kỉ XIX. Phần văn bản dưới đây được trích từ dòng thơ 123 đến dòng thơ 180.
+
+Văn Tiên ghé lại bên đàng,  
+Bẻ cây làm gậy nhằm làng xông vô.  
+Kêu rằng: “Bớ lũ hung đồ,  
+Chớ quen làm thói hổ đồ hại dân.”  
+Phong Lai mặt đỏ phừng phừng:  
+“Thằng nào lại dám lẫy lừng vào đây?  
+Trước gây việc dữ tại mầy,  
+Truyền quân bốn phía phủ vây bịt bùng.”  
+Văn Tiên tả đột hữu xung,  
+Khác nào Triệu Tử phá vòng Đương Dương.  
+Lâu la bốn phía vỡ tan,  
+Đều quăng gươm giáo tìm đàng chạy ngay. 
+
+Phong Lai trở chẳng kịp tay,  
+Bị Tiên một gậy thác rày thân vong.  
+Dẹp rồi lũ kiến chòm ong,  
+Hỏi: “Ai than khóc ở trong xe này?”  
+Thưa rằng: “Tôi thiệt người ngay,  
+Sa cơ nên mới lầm tay hung đồ.  
+Trong xe chật hẹp khôn phô,  
+Cúi đầu trăm lạy, cứu cô tôi cùng.”  
+Vân Tiên nghe nói động lòng,  
+Đáp rằng: “Ta đã trừ dòng lâu la. 
+
+Khoan khoan ngồi đó chớ ra,  
+Nàng là phận gái ta là phận trai.  
+Tiểu thơ con gái nhà ai,  
+Đi đâu nên nỗi mang tai bất kì?  
+Chẳng hay tên họ là chi  
+Khuê môn phận gái việc gì đến đây?  
+Trước sau chưa hãn dạ này,  
+Hai nàng ai tớ, ai thầy nói ra”.  
+Thưa rằng: “Tôi Kiều Nguyệt Nga,  
+Con này tỳ tất tên là Kim Liên.  
+Quê nhà ở quận Tây Xuyên,  
+Cha làm Tri phủ ở miền Hà Khê,  
+Sai quân đem bức thư về,  
+Rước tôi qua đó định bề nghi gia.  
+
+Làm con đâu dám cãi cha,  
+Ví dầu ngàn dặm đường xa cũng đành.  
+Chẳng qua là sự bất bình,  
+Hay vầy cũng chẳng đáng trình làm chi.  
+Lâm nguy chẳng gặp giải nguy,  
+Tiết trăm năm cũng bỏ đi một hồi.  
+Trước xe quân tử tạm ngồi,  
+Xin cho tiện thiếp lạy rồi sẽ thưa.  
+Chút tôi liễu yếu đào thơ,  
+Giữa đường lâm phải bụi dơ đã phần.  
+
+Hà Khê qua đó cũng gần,  
+Xin theo cùng thiếp đến nhà cho chàng.  
+Gặp đây đương lúc giữa đàng,  
+Của tiền chẳng có, bạc vàng cũng không.  
+Gẫm câu báo đức thù công,  
+Lấy chi cho phỉ tấm lòng cùng ngươi.”  
+Văn Tiên nghe nói liền cười:  
+“Làm ơn há dễ trông người trả ơn.  
+Nay đã rõ đặng nguồn cơn,  
+Nào ai tính thiệt so hơn làm gì.  
+Nhớ câu kiến ngãi bất vi,  
+Làm người thế ấy cũng phi anh hùng.”

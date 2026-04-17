@@ -1,0 +1,67 @@
+---
+id: tri_thuc_ngu_van_9_bai5
+ten: "Tri thức Ngữ văn: Đôi nét về lịch sử văn học Việt Nam; Truyện thơ Nôm; Một số hiểu biết sơ giản về chữ Nôm và chữ Quốc ngữ; Điển tích, điển cổ: đặc điểm và tác dụng"
+loai: tri_thuc_ngu_van
+bai: 5
+chu_de: [lịch sử văn học Việt Nam, văn học dân gian, văn học viết, văn học chữ Hán, văn học chữ Nôm, văn học chữ Quốc ngữ, truyện thơ Nôm, chữ Nôm, chữ Quốc ngữ, điển tích, điển cổ]
+lop: 9
+tap: 1
+---
+
+# TRI THỨC NGỮ VĂN
+
+## Đôi nét về lịch sử văn học Việt Nam
+
+Văn học Việt Nam có lịch sử lâu đời, gồm văn học dân gian (sáng tác và lưu truyền bằng phương thức truyền miệng) và văn học viết.
+
+Văn học dân gian Việt Nam rất đa dạng về thể loại, từ các thể tự sự *(thần thoại, truyền thuyết, sử thi, truyện cổ tích, truyện cười, truyện ngụ ngôn,…)*, trữ tình *(ca dao, dân ca)* đến các thể lời nói dân gian *(tục ngữ, câu đố,…)*,…
+
+Văn học viết Việt Nam gồm ba bộ phận: văn học chữ Hán, văn học chữ Nôm (từ thế kỉ X đến hết thế kỉ XIX) và văn học chữ Quốc ngữ (từ đầu thế kỉ XX đến nay). Cả ba bộ phận văn học này, tùy theo bối cảnh lịch sử xã hội và hoàn cảnh sáng tác mà thiên về nội dung yêu nước, tự hào dân tộc (ví dụ: *Nam quốc sơn hà, Hịch tướng sĩ,…*) hoặc thiên về nội dung nhân đạo: thể hiện lòng yêu thương, bênh vực, ngợi ca những phẩm chất tốt đẹp của con người (ví dụ: *Chuyện người con gái Nam Xương, Truyện Kiều,…*).
+
+Trong bộ phận văn học chữ Hán, các thể loại tự sự, gồm cả các thể truyện, đều được viết bằng văn xuôi (ví dụ: *Thánh Tông di thảo* tương truyền của vua Lê Thánh Tông, *Truyền kì mạn lục* của Nguyễn Dữ, *Hoàng Lê nhất thống chí* của Ngô gia văn phái). Trong bộ phận văn học chữ Nôm, thơ trữ tình và các thể truyện đều được viết bằng văn vần (thơ lục bát hoặc một vài thể thơ khác).
+
+Điều khác biệt đáng lưu ý giữa văn học viết bằng chữ Hán, chữ Nôm với văn học viết bằng chữ Quốc ngữ là trong khi văn học chữ Hán, chữ Nôm coi trọng tính quy phạm, vẻ đẹp mực thước, cao nhã, ưa chuộng sử dụng các điển tích, điển cố,… thì văn học chữ Quốc ngữ lại thường đề cao cái đẹp độc đáo, muôn màu muôn vẻ và tinh thần tự do trong sáng tạo của các nhà thơ, nhà văn.
+
+## Truyện thơ Nôm
+
+*Truyện thơ Nôm* là thể loại tự sự bằng văn vần và viết bằng chữ Nôm, ra đời từ thế kỉ XVII, phát triển mạnh vào cuối thế kỉ XVIII và thế kỉ XIX.
+
+Xét theo thể thơ, truyện thơ Nôm chủ yếu được viết theo thể thơ lục bát. Xét về ngôn ngữ và đặc điểm nghệ thuật, truyện thơ Nôm được phân loại thành truyện thơ Nôm bình dân và truyện thơ Nôm bác học. Xét theo tác giả, truyện thơ Nôm được phân loại thành truyện thơ Nôm khuyết danh và truyện thơ Nôm hữu danh. “Khuyết danh” là đề chỉ những tác phẩm không xác định được tác giả (ví dụ *Thạch Sanh, Tống Trân Cúc Hoa, Phạm Tài Ngọc Hoa,…*) khác với “hữu danh” là có tên tác giả (ví dụ *Truyện Kiều* của Nguyễn Du, *Truyện Lục Vân Tiên* của Nguyễn Đình Chiểu).
+
+Cốt truyện của truyện thơ Nôm thường theo một trong hai mô hình: gặp gỡ (hội ngộ) – tai biến (lưu lạc) – đoàn tụ (đoàn viên), ví dụ như *Truyện Kiều, Truyện Lục Vân Tiên,…* hoặc mô hình nhân – quả (ở hiền gặp lành, ở ác gặp dữ), ví dụ như *Quan Âm Thị Kinh, Thạch Sanh,…*
+
+Nhân vật của truyện thơ Nôm thường chia thành hai tuyến: nhân vật chính diện (đại diện cho cái tốt, cái đẹp, tiến bộ) và nhân vật phản diện (đại diện cho cái xấu, cái ác, bạo tàn). Nhân vật chính thường được xây dựng theo khuôn mẫu như: chàng trai tài giỏi, nghĩa khí; cô gái xinh đẹp, nết na,… Bên cạnh nhân vật là con người, trong các truyện thơ Nôm mô phỏng truyện cổ tích thần kì còn có những nhân vật kì ảo như đồ vật hay loài vật thần kì. Đặc điểm, tính cách của nhân vật trong truyện thơ Nôm cũng thường được thể hiện qua hành động, ngôn ngữ (lời thoại), tâm trạng, cảm xúc,…
+
+Lời thoại là lời của nhân vật, gồm đối thoại (lời của các nhân vật nói với nhau) và độc thoại (thường là những lời thoại bộc lộ tâm trạng, cảm xúc, còn gọi “độc thoại nội tâm”). Trừ một số ít truyện thơ Nôm như *Truyện Kiều* của Nguyễn Du có lời của nhân vật gồm cả đối thoại và độc thoại, trong các truyện thơ Nôm nói chung, lời của nhân vật phần lớn là đối thoại.
+
+### Một số hiểu biết sơ giản về chữ viết tiếng Việt: chữ Nôm và chữ Quốc ngữ
+
+Chữ Nôm là hệ thống chữ viết của người Việt được xây dựng dựa trên cơ sở chất liệu chữ Hán và âm đọc Hán Việt. Đây là thành quả văn hoá lớn lao, thể hiện ý thức độc lập, tự chủ của dân tộc và là phương tiện sáng tạo nên nền văn học chữ Nôm đặc sắc. Theo một số công trình nghiên cứu, chữ Nôm có thể đã hình thành vào khoảng thế kỉ VIII – IX và được phát triển, hoàn thiện vào khoảng thế kỉ XIII.
+
+Chữ Quốc ngữ là hệ thống chữ viết do một số giáo sĩ phương Tây dựa vào bộ chữ cái La-tinh để ghi âm tiếng Việt nhằm phục vụ cho việc truyền giảng đạo Thiên Chúa. Chữ Quốc ngữ ra đời vào nửa đầu thế kỉ XVII và được cải tiến, hoàn thiện trong vòng hai thế kỉ tiếp theo. Đây là một hệ thống chữ viết có nhiều ưu điểm, có vai trò quan trọng trong đời sống xã hội, đồng thời là phương tiện làm nên một nền văn học phong phú – nền văn học chữ Quốc ngữ.
+
+## Điển tích, điển cổ: đặc điểm và tác dụng
+
+Điển tích, điển cổ được hiểu là sự việc, câu chữ trong sách xưa, được dẫn lại một cách có ý thức trong tác phẩm văn học. Điển tích, điển cổ thường được gọi chung là điển. Trong sáng tác văn chương, việc sử dụng điển tích, điển cổ làm cho cách diễn đạt trở nên hàm súc, uyên bác, giàu sức biểu hiện, gián tiếp bộc lộ thái độ, cảm xúc của tác giả, đem lại hứng thú cho người đọc.
+
+Ví dụ 1:
+
+Vân Tiên tả đột hữu xung,
+Khác nào Triệu Tử phá vòng Đương Dương.
+(Nguyễn Đình Chiểu, Truyện Lục Vân Tiên)
+
+Trong cặp lục bát trên, tác giả đã sử dụng điển “Triệu Tử phá vòng Đương Dương”, gợi nhớ đến một câu chuyện trong truyện *Tam Quốc diễn nghĩa* (La Quán Trung, Trung Quốc). Trong một lần bị Tào Tháo đánh bại ở Tân Dã, Lưu Bị phải bỏ chạy. Khi đến Đương Dương, do bị đuổi theo nên Lưu Bị phải cướp đường rút về phía nam, tướng tá lạc nhau. Trong hoàn cảnh ấy, Triệu Tử Long một mình bảo vệ vợ con Lưu Bị, đánh phá vòng vây trùng điệp của quân Tào, vượt cầu Trường Bản, tìm gặp Lưu Bị. Với việc sử dụng điển này, hình ảnh nhân vật Lục Vân Tiên hiện lên với vẻ đẹp của mẫu hình dũng tướng lí tưởng Triệu Tử Long. Qua đó, tác giả ca ngợi đức độ của một người “vị nghĩa vong thân” (vì nghĩa quên mình) và tài năng của bậc anh hùng trong tình thế ngặt nghèo, đồng thời giúp người đọc cảm nhận rõ thái độ thán phục, ngưỡng mộ của tác giả dành cho nhân vật.
+
+Ví dụ 2:
+
+Tưởng người dưới nguyệt chén đồng,
+Tin sương luống những rày trông mai chờ.
+Bên trời góc bể bơ vơ,
+Tấm son gột rửa bao giờ cho phai.
+Xót người tựa cửa hôm mai,
+Quạt nồng ấp lạnh những ai đó giờ?
+Sân Lai cách mấy nắng mưa,
+Có khi gốc tử đã vừa người ôm.
+(Nguyễn Du, Truyện Kiều)
+
+Trong tám dòng thơ trên, Nguyễn Du đã sử dụng nhiều điển tích, điển cổ: “dưới nguyệt chén đồng” (điển tích về tình yêu, sự thề nguyền của Trương Quân Thụy và Thôi Oanh Oanh), “sân Lai”, “gốc tử” (điển tích về đạo hiếu của Tăng Sâm, người hiếu học thời Chiến Quốc). Việc sử dụng các điển tích, điển cổ đó làm cho cách diễn đạt cô đọng, hàm súc, giúp người đọc thấu hiểu nỗi lòng của Thuý Kiều: nàng đau đớn, xót xa khi nghĩ về cha mẹ già ở quê nhà, nhớ về mối tình với Kim Trọng, đồng thời khắc hoạ rõ nét tấm lòng hiếu thảo, thuỷ chung, giàu đức hi sinh của nàng. Qua đó, Nguyễn Du cũng gián tiếp bộc lộ tình cảm yêu thương, trân trọng của mình dành cho nhân vật.

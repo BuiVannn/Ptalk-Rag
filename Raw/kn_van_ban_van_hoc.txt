@@ -1,0 +1,61 @@
+---
+id: tri_thuc_ngu_van_9_bai1
+ten: "Tri thức Ngữ văn: Văn bản văn học và các biện pháp tu từ (chơi chữ, điệp thanh, điệp vần)"
+loai: tri_thuc_ngu_van
+bai: 1
+chu_de: [văn bản văn học, hình thức nghệ thuật, kết cấu bài thơ, ngôn ngữ thơ, chơi chữ, điệp thanh, điệp vần]
+lop: 9
+tap: 1
+---
+# TRI THỨC NGỮ VĂN
+
+## Văn bản văn học
+
+Văn bản văn học là công trình nghệ thuật ngôn từ, kết quả hoạt động sáng tác của cá nhân hoặc tập thể nhà văn và là đơn vị độc lập cơ bản của văn học. Văn bản văn học có thể tồn tại dưới dạng truyền miệng hoặc dưới dạng viết (văn tự) với quy mô có thể chỉ là một câu, vài dòng (tục ngữ, ca dao,…) đến hàng vạn câu, hàng ngàn trang (sử thi, tiểu thuyết,…). Về cấu trúc, văn bản văn học là một hệ thống phức tạp gồm hàng loạt yếu tố thuộc các bình diện khác nhau của nội dung và hình thức.
+
+### Hình thức nghệ thuật của văn bản văn học
+
+Hình thức nghệ thuật của văn bản văn học là cách tổ chức, kết nối mọi yếu tố (bố cục, kết cấu, ngôn ngữ, biện pháp tu từ, vần, nhịp,…) nhằm tạo nên tính chính thể của tác phẩm.
+
+### Kết cấu của bài thơ
+
+Kết cấu của bài thơ là toàn bộ tổ chức chặt chẽ và sinh động các yếu tố về nội dung và hình thức của bài thơ, tạo ra tính toàn vẹn và thể hiện một cách tốt nhất chủ đề, tư tưởng của tác phẩm. Kết cấu của bài thơ được biểu hiện ở mọi phương diện tổ chức của tác phẩm: (1) sự chọn lựa thể thơ; (2) sự sắp xếp các phần, các đoạn thơ theo một trình tự nhất định (bố cục); (3) sự triển khai mạch cảm xúc; (4) sự phối hợp của vần, nhịp, hình ảnh thơ, các biện pháp tu từ,…
+
+### Ngôn ngữ thơ
+
+Ngôn ngữ thơ có đặc điểm là hàm súc, ngắn gọn, giàu hình ảnh, gợi nhiều hơn tả, giàu nhạc điệu, được tổ chức thành một cấu trúc đặc biệt: có vần, nhịp, thanh điệu, đối,… Thế giới nội tâm của nhà thơ không chỉ được thể hiện bằng ý nghĩa của từ ngữ mà còn được thể hiện qua âm thanh, nhịp điệu của từ ngữ, những yếu tố ấy góp phần làm tăng thêm hàm nghĩa cho bài thơ. Những đặc điểm trên khiến cho bài thơ dễ dàng tác động trực tiếp đến cảm xúc của người đọc và khắc sâu trong tâm trí họ.
+
+### Biện pháp tu từ chơi chữ, điệp thanh, điệp vần: đặc điểm và tác dụng
+
+Chơi chữ là biện pháp tu từ sử dụng âm thanh, từ ngữ để tạo ra ý nghĩa bất ngờ, thú vị, làm tăng sức hấp dẫn cho văn bản. Chơi chữ có thể dựa trên hiện tượng đồng âm, lối nói gần âm, cách điệp âm, lối nói lái, lối tách từ,… Biện pháp tu từ này thường được sử dụng trong sáng tác văn chương (đặc biệt là trong thơ văn trào phúng) và trong cuộc sống hằng ngày.
+
+Ví dụ:
+
+Bà già đi chợ Cầu Đông  
+Bói xem một quẻ lấy chồng lợi chăng?  
+Thầy bói xem quẻ nói rằng:  
+Lợi thì có lợi, nhưng rằng không còn.  
+
+(Ca dao)  
+
+Trong ví dụ trên, tác giả dân gian đã sử dụng biện pháp tu từ chơi chữ dựa trên hiện tượng đồng âm (lợi₁ – “lợi ích” và lợi₂ – “phần thịt bao quanh chân răng”) với mục đích tạo ra sắc thái hài hước, di dỏm, làm tăng sức hấp dẫn cho bài ca dao.  
+
+**Điệp thanh** là biện pháp tu từ lặp lại thanh điệu (thường là cùng thuộc thanh bằng hay thanh trắc) nhằm mục đích tạo nên nhạc tính, tăng tính tạo hình và sức biểu cảm cho văn bản.  
+
+Ví dụ:  
+
+*Khí trời quanh tôi làm bằng to*  
+*Khí trời quanh tôi làm bằng thơ.*  
+(Xuân Diệu, Nhị hồ)  
+
+Việc sử dụng sáu thanh bằng liên tiếp trong mỗi dòng thơ gợi ra một không gian rất nhẹ và rất thơ. Trong trường hợp này, biện pháp điệp thanh giúp tăng tính tạo hình và sức biểu cảm cho sự diễn đạt, đồng thời góp phần làm nên nhạc tính cho đoạn thơ.  
+
+**Điệp vần** là biện pháp tu từ lặp lại những âm tiết có phần vần giống nhau nhằm mục đích làm tăng sức biểu cảm và nhạc tính cho văn bản.  
+
+Ví dụ:  
+
+*Lá bàng đang đó ngọn cây*  
+*Sếu giang mang lánh đang bay ngang trời*  
+(Tố Hữu, Tiếng hát sang xuân)  
+
+Trong ví dụ trên, việc lặp lại các âm tiết có vần “ang” góp phần quan trọng làm nên nhạc tính cho hai dòng thơ, đồng thời gợi cho người đọc hình dung về một không gian rộng lớn, khoáng đạt.

@@ -1,0 +1,53 @@
+{
+  "the_loai": [
+    "thơ",
+    "tùy bút",
+    "truyện truyền kì",
+    "truyện thơ Nôm",
+    "nghị luận văn học",
+    "văn bản thông tin",
+    "tri_thuc_ngu_van"
+  ],
+  "giai_doan": [
+    "Trung đại",
+    "1930–1945",
+    "1945–1954",
+    "1954–1975",
+    "Sau 1975",
+    "Thế kỷ XX"
+  ],
+  "chu_de": [
+    "tình yêu quê hương",
+    "tình cảm gia đình",
+    "tình bà cháu",
+    "người lính",
+    "kháng chiến",
+    "thiên nhiên",
+    "thân phận người phụ nữ",
+    "oan khuất",
+    "nghị luận văn học",
+    "di tích lịch sử",
+    "yếu tố kỳ ảo",
+    "lý tưởng anh hùng",
+    "tình yêu cuộc sống",
+    "khát vọng cống hiến",
+    "đất nước",
+    "văn học dân gian",
+    "truyện cổ tích",
+    "công lý",
+    "khoan dung",
+    "bảo tồn thiên nhiên",
+    "lịch sử kháng chiến",
+    "di sản văn hóa",
+    "làng chài",
+    "biển cả",
+    "mùa xuân"
+  ],
+  "lop": [
+    9
+  ],
+  "tap": [
+    1,
+    2
+  ]
+}
